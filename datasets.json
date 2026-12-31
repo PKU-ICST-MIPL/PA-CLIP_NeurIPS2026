@@ -1,0 +1,37 @@
+{
+  "cub": {
+    "images": "CUB_200_2011",
+    "annotations": "CUB_200_2011/cub.jsonl",
+    "classes": "CUB_200_2011/cub_classes.json"
+  },
+  "aircraft": {
+    "images": "fgvc_aircraft",
+    "annotations": "fgvc_aircraft/aricraft.jsonl",
+    "classes": "fgvc_aircraft/aircraft_classes.json"
+  },
+  "dogs": {
+    "images": "standford_dogs",
+    "annotations": "standford_dogs/dogs.jsonl",
+    "classes": "standford_dogs/dogs_classes.json"
+  },
+  "pets": {
+    "images": "oxford_pets",
+    "annotations": "oxford_pets/pets.jsonl",
+    "classes": "oxford_pets/pets_classes.json"
+  },
+  "nabirds": {
+    "images": "nabirds",
+    "annotations": "nabirds/nabirds.jsonl",
+    "classes": "nabirds/nabirds_classes.json"
+  },
+  "flowers": {
+    "images": "Flowers102",
+    "annotations": "Flowers102/flowers.jsonl",
+    "classes": "Flowers102/flowers_classes.json"
+  },
+  "cars": {
+    "images": "StanfordCars",
+    "annotations": "StanfordCars/cars.jsonl",
+    "classes": "StanfordCars/cars_classes.json"
+  }
+}
